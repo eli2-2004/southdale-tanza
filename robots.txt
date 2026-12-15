@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://southdale-tanza-by-inner-sparc.vercel.app/sitemap.xml
